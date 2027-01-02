@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#141414"/>
+  <!-- Outer Frame -->
+  <rect x="24" y="24" width="592" height="352" rx="10" fill="#1B1B1B" stroke="#2F2F2F" stroke-width="1.2"/>
+  <!-- Top Bar -->
+  <path d="M24 34 C24 28.48 28.48 24 34 24 H606 C611.52 24 616 28.48 616 34 V62 H24 V34 Z" fill="#212121"/>
+  <line x1="24" y1="62" x2="616" y2="62" stroke="#2F2F2F" stroke-width="1"/>
+  <rect x="40" y="35" width="16" height="16" rx="4" fill="#FD6F00"/>
+  <text x="48" y="46.5" text-anchor="middle" fill="#FFFFFF" font-family="Lato, system-ui, sans-serif" font-size="9" font-weight="900">IT</text>
+  <text x="64" y="47" fill="#DFDFDF" font-family="Lato, system-ui, sans-serif" font-size="11.5" font-weight="700">HotelDesk</text>
+  <text x="136" y="47" fill="#707070" font-family="ui-monospace, monospace" font-size="9">hotel-it.internal / queue</text>
+
+  <!-- Tunnel Status -->
+  <rect x="454" y="34" width="144" height="19" rx="9.5" fill="#141414" stroke="#333333" stroke-width="1"/>
+  <circle cx="466" cy="43.5" r="3" fill="#2F9E66"/>
+  <text x="475" y="47" fill="#DFDFDF" font-family="ui-monospace, monospace" font-size="8.2">CF Tunnel · TLS</text>
+
+  <!-- Split Line -->
+  <line x1="436" y1="62" x2="436" y2="376" stroke="#2F2F2F" stroke-width="1"/>
+
+  <!-- Summary Row -->
+  <rect x="40" y="78" width="118" height="54" rx="8" fill="#141414" stroke="#2B2B2B" stroke-width="1"/>
+  <text x="52" y="96" fill="#959595" font-family="Lato, system-ui, sans-serif" font-size="8.2" font-weight="700">OPEN TICKETS</text>
+  <text x="52" y="120" fill="#FD6F00" font-family="Lato, system-ui, sans-serif" font-size="20" font-weight="900">07</text>
+  <text x="84" y="119" fill="#DFDFDF" font-family="Lato, system-ui, sans-serif" font-size="8.8">2 High</text>
+
+  <rect x="170" y="78" width="118" height="54" rx="8" fill="#141414" stroke="#2B2B2B" stroke-width="1"/>
+  <text x="182" y="96" fill="#959595" font-family="Lato, system-ui, sans-serif" font-size="8.2" font-weight="700">AVG RESPONSE</text>
+  <text x="182" y="120" fill="#FD6F00" font-family="Lato, system-ui, sans-serif" font-size="20" font-weight="900">6m</text>
+  <text x="218" y="119" fill="#2F9E66" font-family="Lato, system-ui, sans-serif" font-size="8.8" font-weight="700">SLA Met</text>
+
+  <rect x="300" y="78" width="118" height="54" rx="8" fill="#141414" stroke="#2B2B2B" stroke-width="1"/>
+  <text x="312" y="96" fill="#959595" font-family="Lato, system-ui, sans-serif" font-size="8.2" font-weight="700">DIRECTORY</text>
+  <text x="312" y="120" fill="#DFDFDF" font-family="Lato, system-ui, sans-serif" font-size="20" font-weight="900">142</text>
+  <text x="354" y="119" fill="#959595" font-family="Lato, system-ui, sans-serif" font-size="8.8">ext</text>
+
+  <!-- Tickets Header -->
+  <text x="40" y="158" fill="#FFFFFF" font-family="Lato, system-ui, sans-serif" font-size="12" font-weight="700">Active Department Queue</text>
+  <rect x="342" y="142" width="76" height="22" rx="6" fill="#FD6F00"/>
+  <text x="380" y="156.5" text-anchor="middle" fill="#FFFFFF" font-family="Lato, system-ui, sans-serif" font-size="9" font-weight="700">+ New Ticket</text>
+
+  <!-- Row 1 -->
+  <rect x="40" y="176" width="378" height="50" rx="8" fill="#141414" stroke="#2C2C2C" stroke-width="1"/>
+  <rect x="52" y="191" width="52" height="19" rx="5" fill="#FD6F00" fill-opacity="0.16"/>
+  <text x="78" y="203.5" text-anchor="middle" fill="#FD6F00" font-family="ui-monospace, monospace" font-size="8.5" font-weight="700">#TK-409</text>
+  <text x="116" y="198" fill="#DFDFDF" font-family="Lato, system-ui, sans-serif" font-size="10" font-weight="700">Front Office — Keycard Encoder</text>
+  <text x="116" y="213" fill="#707070" font-family="ui-monospace, monospace" font-size="7.8">Desk 02 · USB driver resync</text>
+  <rect x="336" y="191" width="70" height="19" rx="9.5" fill="#FD6F00"/>
+  <text x="371" y="203.5" text-anchor="middle" fill="#FFFFFF" font-family="Lato, system-ui, sans-serif" font-size="8" font-weight="700">In Progress</text>
+
+  <!-- Row 2 -->
+  <rect x="40" y="236" width="378" height="50" rx="8" fill="#141414" stroke="#2C2C2C" stroke-width="1"/>
+  <rect x="52" y="251" width="52" height="19" rx="5" fill="#2A2A2A"/>
+  <text x="78" y="263.5" text-anchor="middle" fill="#959595" font-family="ui-monospace, monospace" font-size="8.5">#TK-408</text>
+  <text x="116" y="258" fill="#DFDFDF" font-family="Lato, system-ui, sans-serif" font-size="10" font-weight="700">F&amp;B — POS Thermal Printer</text>
+  <text x="116" y="273" fill="#707070" font-family="ui-monospace, monospace" font-size="7.8">Restaurant · Static IP .44 check</text>
+  <rect x="336" y="251" width="70" height="19" rx="9.5" fill="#2F9E66" fill-opacity="0.18" stroke="#2F9E66" stroke-opacity="0.5"/>
+  <text x="371" y="263.5" text-anchor="middle" fill="#52C48A" font-family="Lato, system-ui, sans-serif" font-size="8" font-weight="700">Resolved</text>
+
+  <!-- Row 3 -->
+  <rect x="40" y="296" width="378" height="50" rx="8" fill="#141414" stroke="#2C2C2C" stroke-width="1"/>
+  <rect x="52" y="311" width="52" height="19" rx="5" fill="#2A2A2A"/>
+  <text x="78" y="323.5" text-anchor="middle" fill="#959595" font-family="ui-monospace, monospace" font-size="8.5">#TK-407</text>
+  <text x="116" y="318" fill="#DFDFDF" font-family="Lato, system-ui, sans-serif" font-size="10" font-weight="700">Floor 5 — Meraki AP Signal</text>
+  <text x="116" y="333" fill="#707070" font-family="ui-monospace, monospace" font-size="7.8">Corridor East · PoE uplink OK</text>
+  <rect x="336" y="311" width="70" height="19" rx="9.5" fill="#2F9E66" fill-opacity="0.18" stroke="#2F9E66" stroke-opacity="0.5"/>
+  <text x="371" y="323.5" text-anchor="middle" fill="#52C48A" font-family="Lato, system-ui, sans-serif" font-size="8" font-weight="700">Resolved</text>
+
+  <text x="40" y="363" fill="#707070" font-family="ui-monospace, monospace" font-size="7.8">Node.js · Express · Vite · MySQL · Cloudflare Tunnel</text>
+
+  <!-- Right Panel: Extension Directory -->
+  <text x="454" y="88" fill="#FD6F00" font-family="Lato, system-ui, sans-serif" font-size="9" font-weight="700" letter-spacing="0.8">EXT. DIRECTORY</text>
+  <rect x="454" y="100" width="144" height="26" rx="6" fill="#141414" stroke="#333333" stroke-width="1"/>
+  <text x="466" y="116.5" fill="#707070" font-family="Lato, system-ui, sans-serif" font-size="8.8">Search unit...</text>
+
+  <text x="454" y="152" fill="#DFDFDF" font-family="Lato, system-ui, sans-serif" font-size="9.5" font-weight="700">Front Office</text>
+  <text x="598" y="152" text-anchor="end" fill="#FD6F00" font-family="ui-monospace, monospace" font-size="9.2" font-weight="700">1001</text>
+  <line x1="454" y1="166" x2="598" y2="166" stroke="#2A2A2A" stroke-width="1"/>
+
+  <text x="454" y="186" fill="#DFDFDF" font-family="Lato, system-ui, sans-serif" font-size="9.5" font-weight="700">Housekeeping</text>
+  <text x="598" y="186" text-anchor="end" fill="#959595" font-family="ui-monospace, monospace" font-size="9.2">1120</text>
+  <line x1="454" y1="200" x2="598" y2="200" stroke="#2A2A2A" stroke-width="1"/>
+
+  <text x="454" y="220" fill="#DFDFDF" font-family="Lato, system-ui, sans-serif" font-size="9.5" font-weight="700">F&amp;B Service</text>
+  <text x="598" y="220" text-anchor="end" fill="#959595" font-family="ui-monospace, monospace" font-size="9.2">1204</text>
+  <line x1="454" y1="234" x2="598" y2="234" stroke="#2A2A2A" stroke-width="1"/>
+
+  <text x="454" y="254" fill="#DFDFDF" font-family="Lato, system-ui, sans-serif" font-size="9.5" font-weight="700">Engineering</text>
+  <text x="598" y="254" text-anchor="end" fill="#959595" font-family="ui-monospace, monospace" font-size="9.2">1310</text>
+  <line x1="454" y1="268" x2="598" y2="268" stroke="#2A2A2A" stroke-width="1"/>
+
+  <text x="454" y="288" fill="#DFDFDF" font-family="Lato, system-ui, sans-serif" font-size="9.5" font-weight="700">IT Duty Desk</text>
+  <text x="598" y="288" text-anchor="end" fill="#FD6F00" font-family="ui-monospace, monospace" font-size="9.2" font-weight="700">1400</text>
+
+  <rect x="454" y="310" width="144" height="46" rx="8" fill="#141414" stroke="#FD6F00" stroke-opacity="0.35"/>
+  <text x="466" y="328" fill="#959595" font-family="ui-monospace, monospace" font-size="7.5">ACCESS ROUTE</text>
+  <circle cx="469" cy="343" r="2.8" fill="#2F9E66"/>
+  <text x="478" y="346" fill="#DFDFDF" font-family="ui-monospace, monospace" font-size="8.2">Tunnel · 14ms OK</text>
+</svg>

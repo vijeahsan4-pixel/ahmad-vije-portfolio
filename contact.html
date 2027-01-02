@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Contact me — Ahmad Vije Ahsan</title>
+  <meta name="description" content="Contact Ahmad Vije Ahsan for hospitality IT support, network infrastructure, or custom internal web tools." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#121212',
+            surface: '#1B1B1B',
+            orange: '#FD6F00',
+            orangeHover: '#E46000',
+            textPrimary: '#DFDFDF',
+            textSecondary: '#959595',
+            textMuted: '#707070',
+          },
+          fontFamily: {
+            sans: ['"Lato"', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="bg-obsidian text-textPrimary font-sans antialiased overflow-x-hidden min-h-screen flex flex-col">
+
+  <!-- Top Reading Progress Bar -->
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <header id="navbar" class="fixed top-0 inset-x-0 z-50">
+    <nav class="max-w-7xl mx-auto px-5 sm:px-10 h-16 sm:h-20 flex items-center justify-between gap-4" aria-label="Main Navigation">
+      <a href="index.html#home" class="logo-gradient text-[26px] font-black tracking-wide leading-none shrink-0">VIJE</a>
+
+      <ul class="hidden lg:flex items-center gap-10">
+        <li><a href="index.html#home" class="nav-link" data-i18n="nav.home">Home</a></li>
+        <li><a href="index.html#services" class="nav-link" data-i18n="nav.services">Services</a></li>
+        <li><a href="about.html" class="nav-link" data-i18n="nav.about">About me</a></li>
+        <li><a href="projects.html" class="nav-link" data-i18n="nav.portfolio">Portfolio</a></li>
+        <li><a href="contact.html" class="nav-link is-active" aria-current="page" data-i18n="nav.contact">Contact me</a></li>
+      </ul>
+
+      <div class="hidden lg:flex items-center gap-5 shrink-0">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" data-lang="en" class="lang-btn is-active" aria-pressed="true">EN</button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button type="button" data-lang="id" class="lang-btn" aria-pressed="false">ID</button>
+        </div>
+        <a href="contact.html" class="btn-orange btn-orange-sm magnetic" data-i18n="btn.hireMe">Hire Me</a>
+      </div>
+
+      <div class="lg:hidden flex items-center gap-4">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" data-lang="en" class="lang-btn is-active" aria-pressed="true">EN</button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button type="button" data-lang="id" class="lang-btn" aria-pressed="false">ID</button>
+        </div>
+        <button id="menu-toggle" type="button" class="inline-flex flex-col items-center justify-center gap-[5px] w-10 h-10 -mr-2" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </nav>
+
+    <div id="mobile-menu" class="lg:hidden hidden mobile-drawer">
+      <div class="px-6 py-8 flex flex-col justify-between min-h-full gap-8">
+        <ul class="divide-y divide-[#282828] border-b border-[#282828]">
+          <li><a href="index.html#home" class="block py-4 text-2xl font-bold text-textPrimary hover:text-orange transition-colors" data-i18n="nav.home">Home</a></li>
+          <li><a href="index.html#services" class="block py-4 text-2xl font-bold text-textPrimary hover:text-orange transition-colors" data-i18n="nav.services">Services</a></li>
+          <li><a href="about.html" class="block py-4 text-2xl font-bold text-textPrimary hover:text-orange transition-colors" data-i18n="nav.about">About me</a></li>
+          <li><a href="projects.html" class="block py-4 text-2xl font-bold text-textPrimary hover:text-orange transition-colors" data-i18n="nav.portfolio">Portfolio</a></li>
+          <li><a href="contact.html" class="block py-4 text-2xl font-bold text-orange" data-i18n="nav.contact">Contact me</a></li>
+        </ul>
+        <div class="space-y-4 pb-6">
+          <p class="text-center text-sm text-textSecondary">vijeahsan4@gmail.com</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 flex items-center max-w-3xl w-full mx-auto px-5 sm:px-10 pt-28 sm:pt-32 pb-20">
+    <div class="w-full">
+      <div class="text-center">
+        <h1 data-i18n="contact.title" class="text-white text-4xl sm:text-[46px] font-black tracking-tight">Contact me</h1>
+        <p data-i18n="contact.sub" class="mt-3 text-textMuted text-base sm:text-[18px]">Need hospitality IT support, network troubleshooting, or internal web tools? Reach out anytime.</p>
+      </div>
+
+      <div class="mt-8 flex flex-wrap items-center justify-center gap-3 text-sm">
+        <a href="mailto:vijeahsan4@gmail.com" class="font-bold text-textPrimary hover:text-orange transition-colors">vijeahsan4@gmail.com</a>
+        <button type="button" id="copy-email-btn" data-copy-email data-i18n="contact.copy" class="px-3 py-1 rounded-md bg-surface border border-[#343434] text-xs font-bold text-orange hover:border-orange transition-colors cursor-pointer">Copy</button>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=vijeahsan4@gmail.com&su=Portfolio%20Inquiry" target="_blank" rel="noopener noreferrer" class="px-3 py-1 rounded-md bg-surface border border-[#343434] text-xs font-bold text-textSecondary hover:text-white hover:border-[#555] transition-colors">Gmail ↗</a>
+      </div>
+
+      <form id="contact-form" class="mt-10 space-y-5" novalidate>
+        <input type="text" name="_honey" class="hidden" tabindex="-1" autocomplete="off" />
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <input id="contact-name" name="name" type="text" required autocomplete="name" data-i18n-placeholder="contact.phName" placeholder="Name" class="dark-input" />
+          <input id="contact-email" name="email" type="email" required autocomplete="email" data-i18n-placeholder="contact.phEmail" placeholder="Email" class="dark-input" />
+        </div>
+
+        <div>
+          <p data-i18n="contact.quickSelect" class="text-xs font-bold uppercase tracking-wider text-textMuted mb-2.5 text-center sm:text-left">Quick select topic</p>
+          <div class="flex flex-wrap justify-center sm:justify-start gap-2" role="group" aria-label="Service quick selection">
+            <button type="button" class="service-chip min-h-[38px]" data-chip-value="IT Infrastructure">IT Infrastructure</button>
+            <button type="button" class="service-chip min-h-[38px]" data-chip-value="Hospitality PMS & POS">PMS / POS</button>
+            <button type="button" class="service-chip min-h-[38px]" data-chip-value="Linux & Mail Server">Linux &amp; Mail Server</button>
+            <button type="button" class="service-chip min-h-[38px]" data-chip-value="Internal Web Tools">Internal Web Tool</button>
+          </div>
+        </div>
+
+        <input id="contact-subject" name="subject" type="text" data-i18n-placeholder="contact.phSubject" placeholder="Subject / Service (optional)" class="dark-input" />
+
+        <textarea id="contact-message" name="message" rows="5" required data-i18n-placeholder="contact.phMessage" placeholder="Project details or message..." class="dark-input resize-y"></textarea>
+
+        <p id="form-error" class="hidden text-sm font-semibold text-[#F87171] bg-[#E05252]/10 border border-[#E05252]/35 rounded-lg px-4 py-3" role="alert"></p>
+
+        <div id="form-fallback" class="hidden p-4 rounded-lg bg-surface border border-[#363636] space-y-3">
+          <p data-i18n="contact.fallbackHint" class="text-sm text-textSecondary">Send your message directly via Gmail Web or your default mail app:</p>
+          <div class="flex flex-wrap gap-3">
+            <a id="fallback-gmail-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-orange btn-orange-sm"><span data-i18n="contact.openGmail">Open in Gmail Web ↗</span></a>
+            <a id="fallback-mailto-link" href="#" class="btn-outline-grey !py-2 !px-4 !text-sm"><span data-i18n="contact.openMailApp">Open Mail App</span></a>
+          </div>
+        </div>
+
+        <div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <p data-i18n-html="contact.formNote" class="text-xs text-textMuted text-center sm:text-left">Delivered directly to <strong class="text-textSecondary">vijeahsan4@gmail.com</strong></p>
+          <button type="submit" id="contact-submit-btn" class="btn-outline-grey magnetic min-h-[48px] !px-10 !border-orange !text-white hover:!bg-orange w-full sm:w-auto">
+            <span id="contact-submit-label" data-i18n="contact.sendBtn">Send</span>
+            <svg id="submit-spinner-icon" class="hidden w-4 h-4 animate-spin" fill="none" viewBox="0 0 24 24">
+              <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="3"></circle>
+              <path class="opacity-90" fill="currentColor" d="M4 12a8 8 0 018-8v3a5 5 0 00-5 5H4z"></path>
+            </svg>
+          </button>
+        </div>
+      </form>
+
+      <div id="form-success" class="hidden mt-10 p-10 rounded-2xl bg-surface border border-[#2E2E2E] text-center space-y-4">
+        <div class="w-12 h-12 rounded-full bg-orange/15 border border-orange/40 text-orange mx-auto flex items-center justify-center">
+          <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
+        </div>
+        <h2 data-i18n="contact.successTitle" class="text-white text-2xl font-bold">Message Sent!</h2>
+        <p data-i18n="contact.successDesc" class="text-textSecondary text-sm max-w-md mx-auto leading-relaxed">Thank you for reaching out. Your message has been sent to vijeahsan4@gmail.com and I will reply shortly.</p>
+        <div class="pt-2">
+          <button type="button" id="send-another-btn" class="btn-outline-grey !py-2.5 !px-6 !text-sm" data-i18n="contact.sendAnother">Send another message</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-surface pt-10 pb-8 border-t border-[#242424]">
+    <div class="max-w-7xl mx-auto px-5 sm:px-10 text-center">
+      <a href="index.html#home" class="logo-gradient inline-block text-[26px] font-black tracking-wide leading-none">VIJE</a>
+      <ul class="mt-6 flex flex-wrap items-center justify-center gap-x-8 gap-y-2 text-sm font-medium text-textSecondary">
+        <li><a href="index.html#home" class="hover:text-orange transition-colors" data-i18n="nav.home">Home</a></li>
+        <li><a href="index.html#services" class="hover:text-orange transition-colors" data-i18n="nav.services">Services</a></li>
+        <li><a href="about.html" class="hover:text-orange transition-colors" data-i18n="nav.about">About me</a></li>
+        <li><a href="projects.html" class="hover:text-orange transition-colors" data-i18n="nav.portfolio">Portfolio</a></li>
+        <li><a href="contact.html" class="hover:text-orange transition-colors" data-i18n="nav.contact">Contact me</a></li>
+      </ul>
+      <div class="mt-8 pt-6 border-t border-[#2E2E2E] text-xs text-textMuted">
+        &copy; <span id="current-year">2026</span> Ahmad Vije Ahsan — IT Hospitality Support.
+      </div>
+    </div>
+  </footer>
+
+  <nav id="mobile-bottom-nav" aria-label="Mobile quick navigation">
+    <a href="index.html#home" class="dock-item">
+      <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12l8.954-8.955a1.126 1.126 0 011.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75" /></svg>
+      <span data-i18n="nav.homeShort">Home</span>
+    </a>
+    <a href="index.html#services" class="dock-item">
+      <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6A2.25 2.25 0 016 3.75h2.25A2.25 2.25 0 0110.5 6v2.25a2.25 2.25 0 01-2.25 2.25H6a2.25 2.25 0 01-2.25-2.25V6zM3.75 15.75A2.25 2.25 0 016 13.5h2.25a2.25 2.25 0 012.25 2.25V18a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 18v-2.25zM13.5 6a2.25 2.25 0 012.25-2.25H18A2.25 2.25 0 0120.25 6v2.25A2.25 2.25 0 0118 10.5h-2.25a2.25 2.25 0 01-2.25-2.25V6zM13.5 15.75a2.25 2.25 0 012.25-2.25H18a2.25 2.25 0 012.25 2.25V18A2.25 2.25 0 0118 20.25h-2.25A2.25 2.25 0 0113.5 18v-2.25z" /></svg>
+      <span data-i18n="nav.servicesShort">Services</span>
+    </a>
+    <a href="about.html" class="dock-item">
+      <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z" /></svg>
+      <span data-i18n="nav.aboutShort">About</span>
+    </a>
+    <a href="projects.html" class="dock-item">
+      <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12.75V12A2.25 2.25 0 014.5 9.75h15A2.25 2.25 0 0121.75 12v.75m-8.69-6.44l-2.12-2.12a1.5 1.5 0 00-1.061-.44H4.5A2.25 2.25 0 002.25 6v12a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18V9a2.25 2.25 0 00-2.25-2.25h-5.379a1.5 1.5 0 01-1.06-.44z" /></svg>
+      <span data-i18n="nav.portfolioShort">Projects</span>
+    </a>
+    <a href="contact.html" class="dock-item is-active" aria-current="page">
+      <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" /></svg>
+      <span data-i18n="nav.contactShort">Contact</span>
+    </a>
+  </nav>
+
+  <button type="button" id="back-to-top" aria-label="Back to top" data-i18n-aria-label="ui.backToTop">
+    <svg class="btt-ring" viewBox="0 0 48 48" aria-hidden="true">
+      <circle class="btt-ring-fill" cx="24" cy="24" r="21"></circle>
+    </svg>
+    <svg class="w-4 h-4 relative z-10" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 15.75l7.5-7.5 7.5 7.5" />
+    </svg>
+  </button>
+
+  <div id="toast" class="toast fixed bottom-6 left-1/2 z-[70] pointer-events-none" role="status" aria-live="polite">
+    <div class="flex items-center gap-2.5 px-4 py-2.5 rounded-lg bg-surface border border-[#3A3A3A] text-white shadow-2xl text-sm font-bold">
+      <span class="w-2 h-2 rounded-full bg-orange"></span>
+      <span id="toast-text">Copied</span>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

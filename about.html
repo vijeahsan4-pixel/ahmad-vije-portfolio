@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>About me — Ahmad Vije Ahsan</title>
+  <meta name="description" content="About Ahmad Vije Ahsan — IT Hospitality Support at HARRIS &amp; POP! Kelapa Gading. Skills, experience, and infrastructure expertise." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#121212',
+            surface: '#1B1B1B',
+            orange: '#FD6F00',
+            orangeHover: '#E46000',
+            textPrimary: '#DFDFDF',
+            textSecondary: '#959595',
+            textMuted: '#707070',
+          },
+          fontFamily: {
+            sans: ['"Lato"', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="bg-obsidian text-textPrimary font-sans antialiased overflow-x-hidden min-h-screen flex flex-col">
+
+  <!-- Top Reading Progress Bar -->
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <header id="navbar" class="fixed top-0 inset-x-0 z-50">
+    <nav class="max-w-7xl mx-auto px-5 sm:px-10 h-16 sm:h-20 flex items-center justify-between gap-4" aria-label="Main Navigation">
+      <a href="index.html#home" class="logo-gradient text-[26px] font-black tracking-wide leading-none shrink-0">VIJE</a>
+
+      <ul class="hidden lg:flex items-center gap-10">
+        <li><a href="index.html#home" class="nav-link" data-i18n="nav.home">Home</a></li>
+        <li><a href="index.html#services" class="nav-link" data-i18n="nav.services">Services</a></li>
+        <li><a href="about.html" class="nav-link is-active" aria-current="page" data-i18n="nav.about">About me</a></li>
+        <li><a href="projects.html" class="nav-link" data-i18n="nav.portfolio">Portfolio</a></li>
+        <li><a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact me</a></li>
+      </ul>
+
+      <div class="hidden lg:flex items-center gap-5 shrink-0">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" data-lang="en" class="lang-btn is-active" aria-pressed="true">EN</button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button type="button" data-lang="id" class="lang-btn" aria-pressed="false">ID</button>
+        </div>
+        <a href="contact.html" class="btn-orange btn-orange-sm magnetic" data-i18n="btn.hireMe">Hire Me</a>
+      </div>
+
+      <div class="lg:hidden flex items-center gap-4">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" data-lang="en" class="lang-btn is-active" aria-pressed="true">EN</button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button type="button" data-lang="id" class="lang-btn" aria-pressed="false">ID</button>
+        </div>
+        <button id="menu-toggle" type="button" class="inline-flex flex-col items-center justify-center gap-[5px] w-10 h-10 -mr-2" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </nav>
+
+    <div id="mobile-menu" class="lg:hidden hidden mobile-drawer">
+      <div class="px-6 py-8 flex flex-col justify-between min-h-full gap-8">
+        <ul class="divide-y divide-[#282828] border-b border-[#282828]">
+          <li><a href="index.html#home" class="block py-4 text-2xl font-bold text-textPrimary hover:text-orange transition-colors" data-i18n="nav.home">Home</a></li>
+          <li><a href="index.html#services" class="block py-4 text-2xl font-bold text-textPrimary hover:text-orange transition-colors" data-i18n="nav.services">Services</a></li>
+          <li><a href="about.html" class="block py-4 text-2xl font-bold text-orange" data-i18n="nav.about">About me</a></li>
+          <li><a href="projects.html" class="block py-4 text-2xl font-bold text-textPrimary hover:text-orange transition-colors" data-i18n="nav.portfolio">Portfolio</a></li>
+          <li><a href="contact.html" class="block py-4 text-2xl font-bold text-textPrimary hover:text-orange transition-colors" data-i18n="nav.contact">Contact me</a></li>
+        </ul>
+        <div class="space-y-4 pb-6">
+          <a href="contact.html" class="btn-orange w-full" data-i18n="btn.hireMe">Hire Me</a>
+          <p class="text-center text-sm text-textSecondary">vijeahsan4@gmail.com</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-5 sm:px-10 pt-28 sm:pt-32 pb-20">
+    <div class="text-center max-w-2xl mx-auto">
+      <h1 data-i18n="about.title" class="text-white text-4xl sm:text-[46px] font-black tracking-tight">About Me</h1>
+      <p data-i18n="about.subtitle" class="mt-3 text-textMuted text-base sm:text-[18px]">IT Hospitality Support — HARRIS &amp; POP! Kelapa Gading</p>
+    </div>
+
+    <section class="mt-16 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-5 flex justify-center pt-10 lg:pt-4">
+        <div class="about-portrait-stage hero-portrait-enter" data-parallax>
+          <div class="hero-circle-bg" aria-hidden="true"></div>
+          <div class="hero-portrait-mask">
+            <img src="foto/foto.vije.png" alt="Ahmad Vije Ahsan" />
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7 space-y-5 text-textSecondary text-[16px] sm:text-[17.5px] leading-[1.85]">
+        <p data-i18n-html="about.intro1" class="text-textPrimary text-lg sm:text-[20px] leading-relaxed">
+          I am <strong class="text-orange font-bold">Ahmad Vije Ahsan</strong>, an IT Hospitality Support specialist currently managing day-to-day IT operations at <strong class="text-white">HARRIS &amp; POP! Kelapa Gading</strong> (The Ascott Limited).
+        </p>
+        <p data-i18n="about.intro2">
+          My primary focus is keeping hotel network infrastructure, server security, and 24/7 hospitality systems running smoothly — from MikroTik &amp; Cisco Meraki networks and PMS/POS systems to meeting and convention technical support.
+        </p>
+        <p data-i18n="about.intro3">
+          Beyond troubleshooting and Linux/Windows server administration, I actively build internal web applications to streamline IT asset inventory tracking, daily inspection checklists, and inter-department ticketing.
+        </p>
+
+        <div class="pt-4 grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-3 sm:gap-4">
+          <button type="button" data-open-cv class="btn-orange magnetic min-h-[48px] !px-3 sm:!px-8">
+            <span data-i18n="btn.downloadCv">Download CV</span>
+          </button>
+          <a href="projects.html" class="btn-outline-grey magnetic min-h-[48px] !px-3 sm:!px-7" data-i18n="nav.portfolio">Portfolio</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Row -->
+    <section class="mt-16 hero-stats-card spotlight-card max-w-2xl mx-auto grid grid-cols-3 text-center reveal">
+      <div class="hero-stat-item px-3">
+        <p class="text-orange text-2xl sm:text-3xl font-black" data-count-to="2" data-count-suffix="+">2+</p>
+        <p data-i18n="hero.stat1" class="mt-1 text-textPrimary text-xs sm:text-sm font-bold">Experiences</p>
+      </div>
+      <div class="hero-stat-item px-3">
+        <p class="text-orange text-2xl sm:text-3xl font-black" data-count-to="15" data-count-suffix="+">15+</p>
+        <p data-i18n="hero.stat2" class="mt-1 text-textPrimary text-xs sm:text-sm font-bold">Systems Managed</p>
+      </div>
+      <div class="hero-stat-item px-3">
+        <p class="text-orange text-2xl sm:text-3xl font-black" data-count-to="99" data-count-suffix="%">99%</p>
+        <p data-i18n="hero.stat3" class="mt-1 text-textPrimary text-xs sm:text-sm font-bold">Uptime Focus</p>
+      </div>
+    </section>
+
+    <!-- Core Skills -->
+    <section class="mt-20">
+      <h2 class="text-white text-2xl sm:text-3xl font-bold text-center mb-10">Skills &amp; Tech Stack</h2>
+      <div class="mobile-snap-row flex overflow-x-auto snap-x snap-mandatory gap-4 -mx-5 px-5 pb-2 sm:mx-0 sm:px-0 sm:pb-0 sm:overflow-visible sm:grid sm:grid-cols-3 lg:grid-cols-5 sm:gap-8 text-center reveal">
+        <div class="skill-gauge shrink-0 w-[132px] snap-center sm:w-auto flex flex-col items-center" data-percent="95">
+          <div class="relative w-24 h-24 sm:w-28 sm:h-28 flex items-center justify-center">
+            <svg class="skill-ring-svg w-full h-full" viewBox="0 0 110 110">
+              <circle class="skill-ring-track" cx="55" cy="55" r="46"></circle>
+              <circle class="skill-ring-fill" cx="55" cy="55" r="46" style="--target-offset: 14.45;"></circle>
+            </svg>
+            <span class="skill-gauge-num absolute text-orange text-lg sm:text-xl font-black">0%</span>
+          </div>
+          <p class="mt-2.5 sm:mt-3 text-white font-bold text-[13.5px] sm:text-[15px] leading-snug">Networking &amp; Wi-Fi</p>
+          <p class="text-textMuted text-[11px] sm:text-xs mt-0.5">MikroTik · Meraki</p>
+        </div>
+        <div class="skill-gauge shrink-0 w-[132px] snap-center sm:w-auto flex flex-col items-center" data-percent="95">
+          <div class="relative w-24 h-24 sm:w-28 sm:h-28 flex items-center justify-center">
+            <svg class="skill-ring-svg w-full h-full" viewBox="0 0 110 110">
+              <circle class="skill-ring-track" cx="55" cy="55" r="46"></circle>
+              <circle class="skill-ring-fill" cx="55" cy="55" r="46" style="--target-offset: 14.45;"></circle>
+            </svg>
+            <span class="skill-gauge-num absolute text-orange text-lg sm:text-xl font-black">0%</span>
+          </div>
+          <p class="mt-2.5 sm:mt-3 text-white font-bold text-[13.5px] sm:text-[15px] leading-snug">Hospitality PMS/POS</p>
+          <p class="text-textMuted text-[11px] sm:text-xs mt-0.5">VHP Cloud · POS</p>
+        </div>
+        <div class="skill-gauge shrink-0 w-[132px] snap-center sm:w-auto flex flex-col items-center" data-percent="88">
+          <div class="relative w-24 h-24 sm:w-28 sm:h-28 flex items-center justify-center">
+            <svg class="skill-ring-svg w-full h-full" viewBox="0 0 110 110">
+              <circle class="skill-ring-track" cx="55" cy="55" r="46"></circle>
+              <circle class="skill-ring-fill" cx="55" cy="55" r="46" style="--target-offset: 34.68;"></circle>
+            </svg>
+            <span class="skill-gauge-num absolute text-orange text-lg sm:text-xl font-black">0%</span>
+          </div>
+          <p class="mt-2.5 sm:mt-3 text-white font-bold text-[13.5px] sm:text-[15px] leading-snug">Linux &amp; Docker</p>
+          <p class="text-textMuted text-[11px] sm:text-xs mt-0.5">Ubuntu · Mailcow</p>
+        </div>
+        <div class="skill-gauge shrink-0 w-[132px] snap-center sm:w-auto flex flex-col items-center" data-percent="85">
+          <div class="relative w-24 h-24 sm:w-28 sm:h-28 flex items-center justify-center">
+            <svg class="skill-ring-svg w-full h-full" viewBox="0 0 110 110">
+              <circle class="skill-ring-track" cx="55" cy="55" r="46"></circle>
+              <circle class="skill-ring-fill" cx="55" cy="55" r="46" style="--target-offset: 43.35;"></circle>
+            </svg>
+            <span class="skill-gauge-num absolute text-orange text-lg sm:text-xl font-black">0%</span>
+          </div>
+          <p class="mt-2.5 sm:mt-3 text-white font-bold text-[13.5px] sm:text-[15px] leading-snug">Internal Web Dev</p>
+          <p class="text-textMuted text-[11px] sm:text-xs mt-0.5">Node.js · MySQL</p>
+        </div>
+        <div class="skill-gauge shrink-0 w-[132px] snap-center sm:w-auto flex flex-col items-center" data-percent="90">
+          <div class="relative w-24 h-24 sm:w-28 sm:h-28 flex items-center justify-center">
+            <svg class="skill-ring-svg w-full h-full" viewBox="0 0 110 110">
+              <circle class="skill-ring-track" cx="55" cy="55" r="46"></circle>
+              <circle class="skill-ring-fill" cx="55" cy="55" r="46" style="--target-offset: 28.90;"></circle>
+            </svg>
+            <span class="skill-gauge-num absolute text-orange text-lg sm:text-xl font-black">0%</span>
+          </div>
+          <p class="mt-2.5 sm:mt-3 text-white font-bold text-[13.5px] sm:text-[15px] leading-snug">Security &amp; Infra</p>
+          <p class="text-textMuted text-[11px] sm:text-xs mt-0.5">AD · CF Tunnel</p>
+        </div>
+      </div>
+
+      <div class="mt-10 flex flex-wrap justify-center gap-2.5">
+        <span class="tech-tag">Networking</span>
+        <span class="tech-tag">MikroTik</span>
+        <span class="tech-tag">Cisco Meraki</span>
+        <span class="tech-tag">Active Directory</span>
+        <span class="tech-tag">VHP Cloud</span>
+        <span class="tech-tag">Ubuntu</span>
+        <span class="tech-tag">Docker</span>
+        <span class="tech-tag">Mailcow</span>
+        <span class="tech-tag">MySQL</span>
+        <span class="tech-tag">Node.js</span>
+        <span class="tech-tag">Cloudflare Tunnel</span>
+      </div>
+    </section>
+
+    <!-- Work Experience -->
+    <section class="mt-20">
+      <h2 data-i18n="about.careerTitle" class="text-white text-2xl sm:text-3xl font-bold text-center mb-10">Work Experience</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <article class="surface-card spotlight-card p-7 reveal">
+          <div class="flex flex-wrap items-start justify-between gap-3">
+            <div>
+              <h3 class="text-white text-xl font-bold">IT Support — HARRIS &amp; POP! Kelapa Gading</h3>
+              <p data-i18n="about.role1Meta" class="mt-1 text-textMuted text-sm font-semibold">The Ascott Limited · Contract · On-site</p>
+            </div>
+            <span data-i18n="about.role1Date" class="px-3 py-1 rounded-full text-xs font-bold bg-orange/15 text-orange border border-orange/35">Dec 2026 – Present</span>
+          </div>
+          <ul class="mt-5 space-y-2.5 text-textSecondary text-[14.5px] leading-relaxed">
+            <li class="flex items-start gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-orange mt-2 shrink-0"></span><span data-i18n="about.role1B1">Manage day-to-day IT operations across two integrated properties: HARRIS Hotel &amp; Conventions and POP! Hotel Kelapa Gading.</span></li>
+            <li class="flex items-start gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-orange mt-2 shrink-0"></span><span data-i18n="about.role1B2">Troubleshoot workstations, printers, POS terminals, and maintain internal network stability along with guest &amp; convention/event Wi-Fi.</span></li>
+            <li class="flex items-start gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-orange mt-2 shrink-0"></span><span data-i18n="about.role1B3">Support hotel systems, coordinate with external vendors during incidents, handle meeting/banquet technical setup, and maintain IT asset documentation.</span></li>
+          </ul>
+        </article>
+
+        <article class="surface-card spotlight-card p-7 reveal" style="--reveal-delay: 80ms;">
+          <div class="flex flex-wrap items-start justify-between gap-3">
+            <div>
+              <h3 class="text-white text-xl font-bold">IT Support — Grand Sahid Jaya Jakarta</h3>
+              <p data-i18n="about.role2Meta" class="mt-1 text-textMuted text-sm font-semibold">Grand Sahid Jaya Hotel · Contract · 1 year</p>
+            </div>
+            <span data-i18n="about.role2Date" class="px-3 py-1 rounded-full text-xs font-bold bg-[#262626] text-textSecondary border border-[#383838]">Jan 2026 – Dec 2026</span>
+          </div>
+          <ul class="mt-5 space-y-2.5 text-textSecondary text-[14.5px] leading-relaxed">
+            <li class="flex items-start gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-textSecondary mt-2 shrink-0"></span><span data-i18n="about.role2B1">Provided technical support and maintained hotel IT infrastructure: PCs/laptops, printers, cashier POS, email, AnyDesk remote support, and Hikvision CCTV/NVR.</span></li>
+            <li class="flex items-start gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-textSecondary mt-2 shrink-0"></span><span data-i18n="about.role2B2">Troubleshot network issues using a structured OSI Layer 1–7 approach (switches, routers, VLANs, trunking, IP addressing, &amp; DNS).</span></li>
+            <li class="flex items-start gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-textSecondary mt-2 shrink-0"></span><span data-i18n="about.role2B3">Handled basic Windows &amp; Linux/Ubuntu Server administration (SSH, Nginx, VMs, web servers) and MySQL/phpMyAdmin database management.</span></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-surface pt-12 pb-8 border-t border-[#242424]">
+    <div class="max-w-7xl mx-auto px-5 sm:px-10 text-center">
+      <a href="index.html#home" class="logo-gradient inline-block text-[26px] font-black tracking-wide leading-none">VIJE</a>
+      <ul class="mt-6 flex flex-wrap items-center justify-center gap-x-8 gap-y-2 text-sm font-medium text-textSecondary">
+        <li><a href="index.html#home" class="hover:text-orange transition-colors" data-i18n="nav.home">Home</a></li>
+        <li><a href="index.html#services" class="hover:text-orange transition-colors" data-i18n="nav.services">Services</a></li>
+        <li><a href="about.html" class="hover:text-orange transition-colors" data-i18n="nav.about">About me</a></li>
+        <li><a href="projects.html" class="hover:text-orange transition-colors" data-i18n="nav.portfolio">Portfolio</a></li>
+        <li><a href="contact.html" class="hover:text-orange transition-colors" data-i18n="nav.contact">Contact me</a></li>
+      </ul>
+      <div class="mt-8 pt-6 border-t border-[#2E2E2E] text-xs text-textMuted">
+        &copy; <span id="current-year">2026</span> Ahmad Vije Ahsan — IT Hospitality Support.
+      </div>
+    </div>
+  </footer>
+
+  <!-- CV Modal -->
+  <div id="cv-modal" class="modal-backdrop fixed inset-0 z-50 hidden items-end sm:items-center justify-center p-0 sm:p-6" role="dialog" aria-modal="true" aria-labelledby="cv-modal-title">
+    <div class="modal-panel relative w-full max-w-3xl shadow-2xl overflow-hidden max-h-[90vh] flex flex-col">
+      <div class="cv-no-print modal-sheet-header sm:hidden pt-2.5 pb-1 bg-[#161616] shrink-0" aria-hidden="true">
+        <div class="sheet-handle"></div>
+      </div>
+      <div class="cv-no-print px-6 py-4 bg-[#161616] border-b border-[#2E2E2E] flex items-center justify-between gap-4">
+        <h3 id="cv-modal-title" class="text-white text-lg font-bold" data-i18n="cv.title">Resume / Curriculum Vitae</h3>
+        <div class="flex items-center gap-3">
+          <button type="button" id="print-cv-btn" class="btn-orange btn-orange-sm"><span data-i18n="cv.print">Print / Save PDF</span></button>
+          <button type="button" class="cv-close w-9 h-9 rounded-lg bg-[#222] text-white hover:bg-orange flex items-center justify-center transition-colors cursor-pointer" aria-label="Close">
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+          </button>
+        </div>
+      </div>
+      <div id="cv-printable" class="p-6 sm:p-8 overflow-y-auto space-y-6 text-sm">
+        <div class="pb-5 border-b border-[#2E2E2E]">
+          <h2 class="text-white text-2xl font-black">Ahmad Vije Ahsan</h2>
+          <p class="text-orange font-bold mt-0.5">IT Hospitality Support</p>
+          <p class="text-textSecondary mt-2">Jakarta, Indonesia · vijeahsan4@gmail.com · HARRIS &amp; POP! Kelapa Gading</p>
+        </div>
+        <div>
+          <h4 class="text-orange text-xs font-bold uppercase tracking-wider mb-2">Summary</h4>
+          <p class="text-textSecondary leading-relaxed">IT Hospitality Support specialist handling daily operations at HARRIS &amp; POP! Kelapa Gading (The Ascott Limited). Experienced in MikroTik &amp; Cisco Meraki, VHP Cloud PMS/POS, Linux/Docker server administration, and internal web applications.</p>
+        </div>
+        <div>
+          <h4 class="text-orange text-xs font-bold uppercase tracking-wider mb-3">Work Experience</h4>
+          <div class="space-y-4">
+            <div>
+              <div class="flex flex-wrap justify-between gap-2"><strong class="text-white">IT Support — HARRIS &amp; POP! Kelapa Gading</strong><span class="text-textMuted text-xs font-bold">Dec 2026 – Present</span></div>
+              <p class="text-textMuted text-xs">The Ascott Limited · Contract · On-site</p>
+            </div>
+            <div>
+              <div class="flex flex-wrap justify-between gap-2"><strong class="text-white">IT Support — Grand Sahid Jaya Jakarta</strong><span class="text-textMuted text-xs font-bold">Jan 2026 – Dec 2026</span></div>
+              <p class="text-textMuted text-xs">Grand Sahid Jaya Hotel · Contract · 1 year</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <nav id="mobile-bottom-nav" aria-label="Mobile quick navigation">
+    <a href="index.html#home" class="dock-item">
+      <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12l8.954-8.955a1.126 1.126 0 011.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75" /></svg>
+      <span data-i18n="nav.homeShort">Home</span>
+    </a>
+    <a href="index.html#services" class="dock-item">
+      <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6A2.25 2.25 0 016 3.75h2.25A2.25 2.25 0 0110.5 6v2.25a2.25 2.25 0 01-2.25 2.25H6a2.25 2.25 0 01-2.25-2.25V6zM3.75 15.75A2.25 2.25 0 016 13.5h2.25a2.25 2.25 0 012.25 2.25V18a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 18v-2.25zM13.5 6a2.25 2.25 0 012.25-2.25H18A2.25 2.25 0 0120.25 6v2.25A2.25 2.25 0 0118 10.5h-2.25a2.25 2.25 0 01-2.25-2.25V6zM13.5 15.75a2.25 2.25 0 012.25-2.25H18a2.25 2.25 0 012.25 2.25V18A2.25 2.25 0 0118 20.25h-2.25A2.25 2.25 0 0113.5 18v-2.25z" /></svg>
+      <span data-i18n="nav.servicesShort">Services</span>
+    </a>
+    <a href="about.html" class="dock-item is-active" aria-current="page">
+      <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z" /></svg>
+      <span data-i18n="nav.aboutShort">About</span>
+    </a>
+    <a href="projects.html" class="dock-item">
+      <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12.75V12A2.25 2.25 0 014.5 9.75h15A2.25 2.25 0 0121.75 12v.75m-8.69-6.44l-2.12-2.12a1.5 1.5 0 00-1.061-.44H4.5A2.25 2.25 0 002.25 6v12a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18V9a2.25 2.25 0 00-2.25-2.25h-5.379a1.5 1.5 0 01-1.06-.44z" /></svg>
+      <span data-i18n="nav.portfolioShort">Projects</span>
+    </a>
+    <a href="contact.html" class="dock-item">
+      <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" /></svg>
+      <span data-i18n="nav.contactShort">Contact</span>
+    </a>
+  </nav>
+
+  <button type="button" id="back-to-top" aria-label="Back to top" data-i18n-aria-label="ui.backToTop">
+    <svg class="btt-ring" viewBox="0 0 48 48" aria-hidden="true">
+      <circle class="btt-ring-fill" cx="24" cy="24" r="21"></circle>
+    </svg>
+    <svg class="w-4 h-4 relative z-10" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 15.75l7.5-7.5 7.5 7.5" />
+    </svg>
+  </button>
+
+  <div id="toast" class="toast fixed bottom-6 left-1/2 z-[70] pointer-events-none" role="status" aria-live="polite">
+    <div class="flex items-center gap-2.5 px-4 py-2.5 rounded-lg bg-surface border border-[#3A3A3A] text-white shadow-2xl text-sm font-bold">
+      <span class="w-2 h-2 rounded-full bg-orange"></span>
+      <span id="toast-text">Copied</span>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

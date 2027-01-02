@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Portfolio — Ahmad Vije Ahsan</title>
+  <meta name="description" content="Selected internal web applications and server infrastructure projects by Ahmad Vije Ahsan." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#121212',
+            surface: '#1B1B1B',
+            orange: '#FD6F00',
+            orangeHover: '#E46000',
+            textPrimary: '#DFDFDF',
+            textSecondary: '#959595',
+            textMuted: '#707070',
+          },
+          fontFamily: {
+            sans: ['"Lato"', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="bg-obsidian text-textPrimary font-sans antialiased overflow-x-hidden min-h-screen flex flex-col">
+
+  <!-- Top Reading Progress Bar -->
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <header id="navbar" class="fixed top-0 inset-x-0 z-50">
+    <nav class="max-w-7xl mx-auto px-5 sm:px-10 h-16 sm:h-20 flex items-center justify-between gap-4" aria-label="Main Navigation">
+      <a href="index.html#home" class="logo-gradient text-[26px] font-black tracking-wide leading-none shrink-0">VIJE</a>
+
+      <ul class="hidden lg:flex items-center gap-10">
+        <li><a href="index.html#home" class="nav-link" data-i18n="nav.home">Home</a></li>
+        <li><a href="index.html#services" class="nav-link" data-i18n="nav.services">Services</a></li>
+        <li><a href="about.html" class="nav-link" data-i18n="nav.about">About me</a></li>
+        <li><a href="projects.html" class="nav-link is-active" aria-current="page" data-i18n="nav.portfolio">Portfolio</a></li>
+        <li><a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact me</a></li>
+      </ul>
+
+      <div class="hidden lg:flex items-center gap-5 shrink-0">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" data-lang="en" class="lang-btn is-active" aria-pressed="true">EN</button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button type="button" data-lang="id" class="lang-btn" aria-pressed="false">ID</button>
+        </div>
+        <a href="contact.html" class="btn-orange btn-orange-sm magnetic" data-i18n="btn.hireMe">Hire Me</a>
+      </div>
+
+      <div class="lg:hidden flex items-center gap-4">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" data-lang="en" class="lang-btn is-active" aria-pressed="true">EN</button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button type="button" data-lang="id" class="lang-btn" aria-pressed="false">ID</button>
+        </div>
+        <button id="menu-toggle" type="button" class="inline-flex flex-col items-center justify-center gap-[5px] w-10 h-10 -mr-2" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </nav>
+
+    <div id="mobile-menu" class="lg:hidden hidden mobile-drawer">
+      <div class="px-6 py-8 flex flex-col justify-between min-h-full gap-8">
+        <ul class="divide-y divide-[#282828] border-b border-[#282828]">
+          <li><a href="index.html#home" class="block py-4 text-2xl font-bold text-textPrimary hover:text-orange transition-colors" data-i18n="nav.home">Home</a></li>
+          <li><a href="index.html#services" class="block py-4 text-2xl font-bold text-textPrimary hover:text-orange transition-colors" data-i18n="nav.services">Services</a></li>
+          <li><a href="about.html" class="block py-4 text-2xl font-bold text-textPrimary hover:text-orange transition-colors" data-i18n="nav.about">About me</a></li>
+          <li><a href="projects.html" class="block py-4 text-2xl font-bold text-orange" data-i18n="nav.portfolio">Portfolio</a></li>
+          <li><a href="contact.html" class="block py-4 text-2xl font-bold text-textPrimary hover:text-orange transition-colors" data-i18n="nav.contact">Contact me</a></li>
+        </ul>
+        <div class="space-y-4 pb-6">
+          <a href="contact.html" class="btn-orange w-full" data-i18n="btn.hireMe">Hire Me</a>
+          <p class="text-center text-sm text-textSecondary">vijeahsan4@gmail.com</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-5 sm:px-10 pt-28 sm:pt-32 pb-20">
+    <div class="text-center max-w-2xl mx-auto">
+      <h1 data-i18n="portfolio.title" class="text-white text-4xl sm:text-[46px] font-black tracking-tight">Portfolio</h1>
+      <p data-i18n="portfolio.sub" class="mt-3 text-textMuted text-base sm:text-[18px]">Internal web applications and server deployments built for hospitality IT operations.</p>
+    </div>
+
+    <div class="mt-8 sm:mt-10 grid grid-cols-3 sm:flex sm:flex-wrap sm:items-center sm:justify-center gap-2 sm:gap-3" role="group" aria-label="Filter projects">
+      <button type="button" data-filter="all" class="filter-btn is-active !px-2 sm:!px-6 min-h-[44px]" data-i18n="filter.all">All</button>
+      <button type="button" data-filter="web-apps" class="filter-btn !px-2 sm:!px-6 min-h-[44px]" data-i18n="filter.web">Web Apps</button>
+      <button type="button" data-filter="infrastructure" class="filter-btn !px-2 sm:!px-6 min-h-[44px]" data-i18n="filter.infra">Infrastructure</button>
+    </div>
+
+    <div class="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+      <article data-category="web-apps" class="project-item project-card spotlight-card tilt-card flex flex-col reveal" style="--reveal-delay: 0ms;">
+        <button type="button" data-project="ticketing" class="open-project-btn block w-full overflow-hidden bg-[#141414] border-b border-[#2A2A2A] cursor-pointer text-left">
+          <img src="assets/project-ticketing.svg" alt="Hotel IT Ticketing &amp; Directory Portal preview" class="w-full h-auto block" />
+        </button>
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 text-xs font-bold">
+              <span class="text-orange uppercase tracking-wider">Web Apps</span>
+              <span class="text-textMuted">Internal Dev</span>
+            </div>
+            <h2 class="mt-2.5 text-white text-xl font-bold leading-snug">Hotel IT Ticketing &amp; Directory Portal</h2>
+            <p data-i18n="projects.p1Desc" class="mt-2.5 text-textSecondary text-sm leading-relaxed">Centralized portal for inter-department hotel IT issue ticketing (Front Office, Housekeeping, F&amp;B, Engineering) combined with an internal extension directory securely exposed via Cloudflare Tunnel.</p>
+            <div class="mt-4 flex flex-wrap gap-1.5">
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">Express</span>
+              <span class="tech-tag">Vite</span>
+              <span class="tech-tag">MySQL</span>
+              <span class="tech-tag">CF Tunnel</span>
+            </div>
+          </div>
+          <div class="mt-5 pt-4 border-t border-[#2A2A2A]">
+            <button type="button" data-project="ticketing" class="open-project-btn inline-flex items-center gap-2 text-sm font-bold text-orange hover:text-white transition-colors cursor-pointer">
+              <span data-i18n="projects.viewDetail">View Details</span>
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article data-category="web-apps" class="project-item project-card spotlight-card tilt-card flex flex-col reveal" style="--reveal-delay: 90ms;">
+        <button type="button" data-project="inventory" class="open-project-btn block w-full overflow-hidden bg-[#141414] border-b border-[#2A2A2A] cursor-pointer text-left">
+          <img src="assets/project-inventory.svg" alt="IT Daily Checklist &amp; Inventory System preview" class="w-full h-auto block" />
+        </button>
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 text-xs font-bold">
+              <span class="text-orange uppercase tracking-wider">Web Apps</span>
+              <span class="text-textMuted">Operations Tool</span>
+            </div>
+            <h2 class="mt-2.5 text-white text-xl font-bold leading-snug">IT Daily Checklist &amp; Inventory System</h2>
+            <p data-i18n="projects.p2Desc" class="mt-2.5 text-textSecondary text-sm leading-relaxed">Internal web application for daily network &amp; server inspection checklists, department-wide IT hardware asset tracking, and automated one-click Excel (.xlsx) reporting.</p>
+            <div class="mt-4 flex flex-wrap gap-1.5">
+              <span class="tech-tag">HTML/CSS</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">MySQL</span>
+              <span class="tech-tag">Excel Export</span>
+            </div>
+          </div>
+          <div class="mt-5 pt-4 border-t border-[#2A2A2A]">
+            <button type="button" data-project="inventory" class="open-project-btn inline-flex items-center gap-2 text-sm font-bold text-orange hover:text-white transition-colors cursor-pointer">
+              <span data-i18n="projects.viewDetail">View Details</span>
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article data-category="infrastructure" class="project-item project-card spotlight-card tilt-card flex flex-col reveal" style="--reveal-delay: 180ms;">
+        <button type="button" data-project="mailserver" class="open-project-btn block w-full overflow-hidden bg-[#141414] border-b border-[#2A2A2A] cursor-pointer text-left">
+          <img src="assets/project-mailserver.svg" alt="On-Premise Mail Server Deployment preview" class="w-full h-auto block" />
+        </button>
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 text-xs font-bold">
+              <span class="text-orange uppercase tracking-wider">Infrastructure</span>
+              <span class="text-textMuted">Linux &amp; Docker</span>
+            </div>
+            <h2 class="mt-2.5 text-white text-xl font-bold leading-snug">On-Premise Mail Server Deployment</h2>
+            <p data-i18n="projects.p3Desc" class="mt-2.5 text-textSecondary text-sm leading-relaxed">Self-hosted containerized mail server deployment on Ubuntu Server powered by Mailcow, featuring full DNS hardening (SPF, DKIM, DMARC), automated TLS, Rspamd anti-spam filtering, and scheduled backups.</p>
+            <div class="mt-4 flex flex-wrap gap-1.5">
+              <span class="tech-tag">Ubuntu</span>
+              <span class="tech-tag">Docker</span>
+              <span class="tech-tag">Mailcow</span>
+            </div>
+          </div>
+          <div class="mt-5 pt-4 border-t border-[#2A2A2A]">
+            <button type="button" data-project="mailserver" class="open-project-btn inline-flex items-center gap-2 text-sm font-bold text-orange hover:text-white transition-colors cursor-pointer">
+              <span data-i18n="projects.viewDetail">View Details</span>
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg>
+            </button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="bg-surface pt-12 pb-8 border-t border-[#242424]">
+    <div class="max-w-7xl mx-auto px-5 sm:px-10 text-center">
+      <a href="index.html#home" class="logo-gradient inline-block text-[26px] font-black tracking-wide leading-none">VIJE</a>
+      <ul class="mt-6 flex flex-wrap items-center justify-center gap-x-8 gap-y-2 text-sm font-medium text-textSecondary">
+        <li><a href="index.html#home" class="hover:text-orange transition-colors" data-i18n="nav.home">Home</a></li>
+        <li><a href="index.html#services" class="hover:text-orange transition-colors" data-i18n="nav.services">Services</a></li>
+        <li><a href="about.html" class="hover:text-orange transition-colors" data-i18n="nav.about">About me</a></li>
+        <li><a href="projects.html" class="hover:text-orange transition-colors" data-i18n="nav.portfolio">Portfolio</a></li>
+        <li><a href="contact.html" class="hover:text-orange transition-colors" data-i18n="nav.contact">Contact me</a></li>
+      </ul>
+      <div class="mt-8 pt-6 border-t border-[#2E2E2E] text-xs text-textMuted">
+        &copy; <span id="current-year">2026</span> Ahmad Vije Ahsan — IT Hospitality Support.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Modal -->
+  <div id="project-modal" class="modal-backdrop fixed inset-0 z-50 hidden items-end sm:items-center justify-center p-0 sm:p-6" role="dialog" aria-modal="true" aria-labelledby="modal-project-title">
+    <div class="modal-panel relative w-full max-w-2xl shadow-2xl overflow-hidden max-h-[88vh] sm:max-h-[90vh] flex flex-col">
+      <div class="modal-sheet-header sm:hidden py-2.5 bg-[#141414] shrink-0" aria-hidden="true">
+        <div class="sheet-handle"></div>
+      </div>
+      <button type="button" class="modal-close absolute top-3.5 right-3.5 z-10 w-9 h-9 rounded-lg bg-[#121212]/90 border border-[#383838] text-white hover:bg-orange hover:border-orange flex items-center justify-center transition-colors cursor-pointer" aria-label="Close">
+        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+      </button>
+      <div class="bg-[#141414] border-b border-[#2E2E2E] shrink-0 overflow-hidden">
+        <img id="modal-project-img" src="" alt="" class="w-full h-auto block max-h-[260px] object-cover object-top" />
+      </div>
+      <div class="modal-content-body p-6 sm:p-7 overflow-y-auto space-y-5">
+        <div>
+          <span id="modal-project-category" class="text-xs font-bold uppercase tracking-wider text-orange"></span>
+          <h3 id="modal-project-title" class="mt-1 text-white text-2xl font-bold leading-tight"></h3>
+          <p id="modal-project-role" class="mt-1 text-xs text-textMuted font-semibold"></p>
+        </div>
+        <p id="modal-project-desc" class="text-textSecondary text-sm sm:text-[15px] leading-relaxed"></p>
+        <div>
+          <h4 data-i18n="projects.modalHighlights" class="text-xs font-bold uppercase tracking-wider text-white mb-2.5">Key Highlights</h4>
+          <ul id="modal-project-highlights" class="space-y-2 text-sm text-textSecondary"></ul>
+        </div>
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-white mb-2.5">Tech Stack</h4>
+          <div id="modal-project-stack" class="flex flex-wrap gap-2"></div>
+        </div>
+        <div class="pt-4 border-t border-[#2E2E2E] flex flex-wrap items-center justify-between gap-3">
+          <div class="flex items-center gap-2">
+            <button type="button" id="modal-prev-project" class="modal-nav-btn" aria-label="Previous project" title="Previous project">
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" /></svg>
+            </button>
+            <span id="modal-project-counter" class="text-xs font-bold text-textMuted px-1.5 min-w-[40px] text-center">1 / 3</span>
+            <button type="button" id="modal-next-project" class="modal-nav-btn" aria-label="Next project" title="Next project">
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" /></svg>
+            </button>
+          </div>
+          <div class="flex items-center gap-2">
+            <a href="contact.html" class="btn-orange btn-orange-sm magnetic" data-i18n="btn.hireMe">Hire Me</a>
+            <button type="button" data-i18n="projects.modalClose" class="modal-close text-sm font-bold text-textSecondary hover:text-white transition-colors px-3 py-2 cursor-pointer">Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <nav id="mobile-bottom-nav" aria-label="Mobile quick navigation">
+    <a href="index.html#home" class="dock-item">
+      <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12l8.954-8.955a1.126 1.126 0 011.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75" /></svg>
+      <span data-i18n="nav.homeShort">Home</span>
+    </a>
+    <a href="index.html#services" class="dock-item">
+      <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6A2.25 2.25 0 016 3.75h2.25A2.25 2.25 0 0110.5 6v2.25a2.25 2.25 0 01-2.25 2.25H6a2.25 2.25 0 01-2.25-2.25V6zM3.75 15.75A2.25 2.25 0 016 13.5h2.25a2.25 2.25 0 012.25 2.25V18a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 18v-2.25zM13.5 6a2.25 2.25 0 012.25-2.25H18A2.25 2.25 0 0120.25 6v2.25A2.25 2.25 0 0118 10.5h-2.25a2.25 2.25 0 01-2.25-2.25V6zM13.5 15.75a2.25 2.25 0 012.25-2.25H18a2.25 2.25 0 012.25 2.25V18A2.25 2.25 0 0118 20.25h-2.25A2.25 2.25 0 0113.5 18v-2.25z" /></svg>
+      <span data-i18n="nav.servicesShort">Services</span>
+    </a>
+    <a href="about.html" class="dock-item">
+      <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z" /></svg>
+      <span data-i18n="nav.aboutShort">About</span>
+    </a>
+    <a href="projects.html" class="dock-item is-active" aria-current="page">
+      <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12.75V12A2.25 2.25 0 014.5 9.75h15A2.25 2.25 0 0121.75 12v.75m-8.69-6.44l-2.12-2.12a1.5 1.5 0 00-1.061-.44H4.5A2.25 2.25 0 002.25 6v12a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18V9a2.25 2.25 0 00-2.25-2.25h-5.379a1.5 1.5 0 01-1.06-.44z" /></svg>
+      <span data-i18n="nav.portfolioShort">Projects</span>
+    </a>
+    <a href="contact.html" class="dock-item">
+      <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" /></svg>
+      <span data-i18n="nav.contactShort">Contact</span>
+    </a>
+  </nav>
+
+  <button type="button" id="back-to-top" aria-label="Back to top" data-i18n-aria-label="ui.backToTop">
+    <svg class="btt-ring" viewBox="0 0 48 48" aria-hidden="true">
+      <circle class="btt-ring-fill" cx="24" cy="24" r="21"></circle>
+    </svg>
+    <svg class="w-4 h-4 relative z-10" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 15.75l7.5-7.5 7.5 7.5" />
+    </svg>
+  </button>
+
+  <div id="toast" class="toast fixed bottom-6 left-1/2 z-[70] pointer-events-none" role="status" aria-live="polite">
+    <div class="flex items-center gap-2.5 px-4 py-2.5 rounded-lg bg-surface border border-[#3A3A3A] text-white shadow-2xl text-sm font-bold">
+      <span class="w-2 h-2 rounded-full bg-orange"></span>
+      <span id="toast-text">Copied</span>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
